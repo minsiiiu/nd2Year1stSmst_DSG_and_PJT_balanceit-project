@@ -1,0 +1,33 @@
+﻿<Window x:Class="FoodIT_Project.SeeMore"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FoodIT_Project"
+        mc:Ignorable="d"
+        Title="SeeMore" Height="660" Width="450">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" Orientation="Vertical" Width="403" Margin="0,0,0,10">
+            <TextBlock Margin="10 10 0 0" HorizontalAlignment="Left" FontSize="18" >000님은 이렇게 드셨어요!</TextBlock>
+            <TextBlock Margin="50 3 0 0" HorizontalAlignment="Left" FontSize="20">먹은 음식(섭취한 칼로리)</TextBlock>
+            <Border Margin="10" BorderThickness="0.5" BorderBrush="Black">
+                <StackPanel>
+                    <TextBlock x:Name="txtTop" Height="210" Width="475"
+                   TextAlignment="Center" HorizontalAlignment="Center" />
+                    <TextBlock x:Name="txtSummary" FontSize="16" TextWrapping="Wrap"/>
+                </StackPanel>
+            </Border>
+            <TextBlock Margin="10 10 0 0" HorizontalAlignment="Left" FontSize="18" >000님의 Feedback</TextBlock>
+            <TextBlock Margin="50 3 0 0" HorizontalAlignment="Left" FontSize="20">부족한 칼로리</TextBlock>
+            <Border Margin="10" BorderThickness="0.5" BorderBrush="Black">
+                <StackPanel>
+                    <TextBlock x:Name="txtBottom" Height="210" Width="475"
+                   TextAlignment="Center" HorizontalAlignment="Center" />
+                </StackPanel>
+            </Border>
+            <Button Height="25" Width="90" Background="#64008C"
+                BorderThickness="0" Content="확인" Foreground="White"
+                Click="btnMainWindow_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

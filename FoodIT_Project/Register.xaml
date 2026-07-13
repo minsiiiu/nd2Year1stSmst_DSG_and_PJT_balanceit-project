@@ -1,0 +1,59 @@
+﻿<Window x:Class="FoodIT_Project.Register"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FoodIT_Project"
+        mc:Ignorable="d"
+        Title="Register" Height="600" Width="400">
+    <ScrollViewer>
+        <StackPanel Margin="20">
+            <TextBlock Text="회원가입" FontSize="22" FontWeight="Bold" Margin="0,0,0,20" HorizontalAlignment="Center"/>
+
+            <TextBlock Text="아이디"/>
+            <TextBox x:Name="txtId" Margin="0,5"/>
+
+            <TextBlock Text="비밀번호"/>
+            <PasswordBox x:Name="txtPw" Margin="0,5"/>
+
+            <TextBlock Text="이름"/>
+            <TextBox x:Name="txtName" Margin="0,5"/>
+
+            <TextBlock Text="나이"/>
+            <TextBox x:Name="txtAge" Margin="0,5"/>
+
+            <TextBlock Text="성별"/>
+            <ComboBox x:Name="cmbGender" Margin="0,5" SelectedIndex="0">
+                <ComboBoxItem Content="성별을 선택해주세요" IsEnabled="False"/>
+                <ComboBoxItem Content="남성"/>
+                <ComboBoxItem Content="여성"/>
+            </ComboBox>
+
+            <TextBlock Text="키 (cm)"/>
+            <TextBox x:Name="txtHeight" Margin="0,5" />
+
+            <TextBlock Text="체중 (kg)"/>
+            <TextBox x:Name="txtWeight" Margin="0,5" />
+
+            <TextBlock Text="목표"/>
+            <ComboBox x:Name="cmbGoal" Margin="0,5" SelectedIndex="0">
+                <ComboBoxItem Content="목표 선택" IsEnabled="False"/>
+                <ComboBoxItem Content="다이어트"/>
+                <ComboBoxItem Content="체중유지"/>
+                <ComboBoxItem Content="벌크업"/>
+            </ComboBox>
+
+            <TextBlock Text="활동수준"/>
+            <ComboBox x:Name="cmbActivity" Margin="0,5" SelectedIndex="0">
+                <ComboBoxItem Content="활동수준 선택" IsEnabled="False"/>
+                <ComboBoxItem Content="거의 없음"/>
+                <ComboBoxItem Content="가벼운 활동"/>
+                <ComboBoxItem Content="보통"/>
+                <ComboBoxItem Content="격렬"/>
+                <ComboBoxItem Content="매우 격렬"/>
+            </ComboBox>
+
+            <Button Content="가입하기" Height="40" Background="#64008C" Foreground="White" Margin="0,10" Click="Register_Click"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

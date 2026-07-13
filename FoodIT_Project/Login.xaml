@@ -1,0 +1,63 @@
+﻿<Window x:Class="FoodIT_Project.Login"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FoodIT_Project"
+        mc:Ignorable="d"
+        Title="Login" Height="560" Width="400">
+    <Grid Background="MediumPurple">
+
+        <Border Width="350" Height="480" Background="White" CornerRadius="5"
+                HorizontalAlignment="Center" VerticalAlignment="Center" Padding="20">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Stretch" >
+
+                <!-- 제목 -->
+                <TextBlock Text="로그인" FontSize="20" FontWeight="Bold" 
+                           HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <!-- 아이디 -->
+                <Grid Margin="0,0,0,10">
+                    <!-- 1) 기본 텍스트로 placeholder 역할 -->
+                    <TextBox x:Name="txtId"
+                             Text="아이디를 입력해주세요"
+                             Foreground="Gray"
+                             Height="40"
+                            
+                             VerticalContentAlignment="Center"
+                             GotFocus="txtId_GotFocus"
+                             LostFocus="txtId_LostFocus"/>
+                </Grid>
+
+                <!-- 비밀번호 -->
+                <Grid Margin="0,0,0,20">
+                    <!-- 2) 실제 입력 박스 -->
+                    <PasswordBox x:Name="txtPw"
+                                 Height="40"
+                                 FontSize="14"
+                                 VerticalContentAlignment="Center"
+                                 GotFocus="txtPw_GotFocus"
+                                 PasswordChanged="txtPw_PasswordChanged"/>
+                    <!-- 3) overlay TextBlock (placeholder) -->
+                    <TextBlock x:Name="pwPlaceholder"
+                               Text="비밀번호를 입력해주세요"
+                               Foreground="Gray"
+                               Margin="10,0,0,0"
+                               VerticalAlignment="Center"
+                               IsHitTestVisible="False"/>
+                </Grid>
+
+                <!-- 로그인 버튼 -->
+                <Button Content="로그인" Height="45" Background="#64008C" 
+                        Foreground="White" FontSize="16" Margin="0,0,0,10"
+                        BorderThickness="0" Cursor="Hand" Click="LoginButton_Click"/>
+
+                <!-- 회원가입 버튼 -->
+                <Button Content="회원가입" Height="45" Background="White"
+                        BorderBrush="#64008C" BorderThickness="1" Foreground="#64008C"
+                        FontSize="16" Cursor="Hand" Click="RegisterButton_Click"/>
+            </StackPanel>
+        </Border>
+
+    </Grid>
+</Window>

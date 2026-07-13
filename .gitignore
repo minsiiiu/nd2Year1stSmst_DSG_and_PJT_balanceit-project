@@ -1,0 +1,18 @@
+# 빌드 산출물
+bin/
+obj/
+
+# NuGet 패키지 (csproj/packages.config로 복원 가능)
+packages/
+
+# Visual Studio 캐시/설정
+.vs/
+*.user
+*.suo
+
+# 민감정보 - 로컬에만 보관, 커밋 금지
+FoodIT_Project/App.config
+
+# OS 임시파일
+.DS_Store
+Thumbs.db

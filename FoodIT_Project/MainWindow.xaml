@@ -1,0 +1,86 @@
+﻿<Window x:Class="FoodIT_Project.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FoodIT_Project"
+        xmlns:lvc="clr-namespace:LiveCharts.Wpf;assembly=LiveCharts.Wpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="700">
+
+    <Grid Background="MediumPurple">
+        <Border Background="White" CornerRadius="5"
+                HorizontalAlignment="Center" VerticalAlignment="Center" Margin="15">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="20" Background="White">
+
+                <TextBlock Margin="0 5 0 6" Text="오늘 뭐 드셨나요?" FontSize="33" HorizontalAlignment="Center" />
+
+                <!-- ── 음식 입력 부분 ──────────────────────────────────────────────────── -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0 5 0 17">
+                    <!-- 1) placeholder 텍스트로 초기화, 회색 글씨 -->
+                    <TextBox x:Name="txtInputFood"
+                             Text="음식을 입력하세요...."
+                             Foreground="Gray"
+                             HorizontalContentAlignment="Center"
+                             Width="200"
+                             GotFocus="txtInputFood_GotFocus"
+                             LostFocus="txtInputFood_LostFocus"/>
+                    <!-- 2) 수량 TextBox도 동일하게 처리 -->
+                    <TextBox x:Name="txtCount"
+                             Text="수량"
+                             Foreground="Gray"
+                             TextAlignment="Center"
+                             Margin="11 0 0 0"
+                             Width="50"
+                             GotFocus="txtCount_GotFocus"
+                             LostFocus="txtCount_LostFocus"/>
+                    <Button Background="#64008C"
+                            Foreground="White"
+                            x:Name="btnResult"
+                            Content="결과 확인"
+                            Width="90"
+                            Margin="10 0 10 0"
+                            Click="btnResult_Click"/>
+                </StackPanel>
+
+                <!-- ── 결과 및 그래프 등 아래 영역은 그대로 ──────────────────────────────── -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0 0 0 5">
+                    <TextBlock x:Name="tbResult1" Margin="5 15 5 0" TextAlignment="Center" Height="150" Width="205"
+                               MouseLeftButtonDown="TextBlock_Click" FontSize="20" HorizontalAlignment="Center"
+                               VerticalAlignment="Center" TextWrapping="Wrap" Cursor="Hand"/>
+
+                    <StackPanel Orientation="Vertical">
+                        
+                        <TextBlock VerticalAlignment="Center" Text="현재 칼로리" Background="LightSlateGray" Foreground="White" TextAlignment="Center" Margin="0 51 10 0"></TextBlock>
+                        <TextBox x:Name="tbResult2" VerticalAlignment="Center" TextAlignment="Center" Foreground="LightSlateGray" BorderBrush="LightSlateGray" BorderThickness="1" Margin="0 0 10 0" Height="30"></TextBox>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Vertical" Margin="0">
+                        <StackPanel>
+                            <TextBlock Background="MediumPurple" Foreground="White" Text="탄" TextAlignment="Center"/>
+                            <TextBox Foreground="MediumPurple" BorderBrush="MediumPurple" TextAlignment="Center" BorderThickness="1" x:Name="tbTan" Height="30" Margin="0 0 0 5"/>
+                        </StackPanel>
+                        <StackPanel>
+                            <TextBlock Background="CornflowerBlue" Foreground="White" Text="단" TextAlignment="Center"/>
+                            <TextBox Foreground="CornflowerBlue" BorderBrush="CornflowerBlue" TextAlignment="Center" BorderThickness="1" x:Name="tbProtein" Height="30" Margin="0 0 0 5"/>
+                        </StackPanel>
+                        <StackPanel>
+                            <TextBlock Background="MediumSeaGreen" Foreground="White" Text="지" TextAlignment="Center"/>
+                            <TextBox Foreground="MediumSeaGreen" BorderBrush="MediumSeaGreen" TextAlignment="Center" BorderThickness="1" x:Name="tbG" Height="30"/>
+                        </StackPanel>
+                        <StackPanel>
+                            <Button x:Name="btnSeeMore" Background="LightGray" BorderThickness="0" Content="자세히 보기..."
+                                    FontSize="10" HorizontalAlignment="Right" Width="70" Height="15" Margin="0 13 0 0"
+                                    Click="btnSeeMore_Click"/>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="105 5 105 27">
+                    <lvc:CartesianChart x:Name="myChart" Width="400" Height="180" LegendLocation="Right"/>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

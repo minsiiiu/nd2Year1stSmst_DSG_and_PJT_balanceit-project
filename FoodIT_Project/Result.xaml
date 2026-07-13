@@ -1,0 +1,34 @@
+﻿<Window x:Class="FoodIT_Project.Result"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FoodIT_Project"
+        mc:Ignorable="d"
+        Title="Result" Height="450" Width="700">
+    <Grid>
+        <StackPanel Orientation="Horizontal">
+            <StackPanel Orientation="Vertical">
+                <TextBlock Margin="0 30 0 0" HorizontalAlignment="Center"
+                       FontSize="20">추천 음식</TextBlock>
+                <Border Margin="20 14 20 0" BorderThickness="0.5" BorderBrush="black">
+                    <ScrollViewer x:Name="recommendfood" Margin="1" HorizontalContentAlignment="Center" Height="300" Width="400"></ScrollViewer>
+                </Border>
+            </StackPanel>
+            <StackPanel Orientation="Vertical">
+                <Border Margin="20 21 0 0" BorderBrush="Black" BorderThickness="0">
+                    <TextBlock FontSize="20" Margin="10" HorizontalAlignment="Center">000님의 섭취기록</TextBlock>
+                </Border>
+                <Border Margin="20 4 0 0" BorderThickness="0.5" BorderBrush="Black">
+                    <ScrollViewer x:Name="foodlist" Margin="1" Height="300" Width="200"></ScrollViewer>
+                </Border>
+                <Button HorizontalAlignment="Right" Background="#64008C" 
+                    Margin="0 10 0 0" BorderThickness="0" Content="확인" 
+                    Foreground="White" Width="70" Height="20"
+                    Click="btnMainWindow_Click"></Button>
+            </StackPanel>
+
+        </StackPanel>
+
+    </Grid>
+</Window>

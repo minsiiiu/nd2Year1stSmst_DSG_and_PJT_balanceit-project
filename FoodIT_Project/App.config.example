@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+    <startup> 
+        <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.7.2" />
+    </startup>
+  <appSettings>
+    <!-- 실제 값은 App.config에 로컬로만 채워넣기. 이 파일은 구조 안내용 템플릿. -->
+    <add key="FirebaseUserDbUrl" value="https://your-project-id-default-rtdb.firebaseio.com/" />
+    <add key="FirebaseUserAuthSecret" value="YOUR_SECRET_HERE" />
+    <add key="FirebaseFoodDbUrl" value="https://your-food-project-id-default-rtdb.firebaseio.com/" />
+    <add key="FirebaseFoodAuthSecret" value="YOUR_SECRET_HERE" />
+    <add key="FirebaseSeeMoreAuthSecret" value="YOUR_SECRET_HERE" />
+  </appSettings>
+</configuration>
